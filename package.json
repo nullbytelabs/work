@@ -50,7 +50,7 @@
     "yaml": "^2.5.1"
   },
   "optionalDependencies": {
-    "@earendil-works/gondolin": "^0.14.0",
+    "@earendil-works/gondolin": "^0.15.0",
     "@earendil-works/pi-coding-agent": "^0.99.0",
     "@opentelemetry/exporter-metrics-otlp-proto": "^0.221.0",
     "@opentelemetry/exporter-trace-otlp-proto": "^0.221.0",
