@@ -70,7 +70,7 @@
     "fast-check": "4.11.1",
     "globals": "17.11.0",
     "jscpd": "5.4.4",
-    "knip": "6.41.0",
+    "knip": "6.58.0",
     "typescript": "6.0.3",
     "typescript-eslint": "8.68.0"
   }
