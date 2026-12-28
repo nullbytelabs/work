@@ -41,7 +41,7 @@
     "prepack": "npm run build"
   },
   "dependencies": {
-    "@electric-sql/pglite": "^0.5.1",
+    "@electric-sql/pglite": "^0.6.0",
     "@electric-sql/pglite-socket": "^0.2.1",
     "@opentelemetry/api": "^1.9.1",
     "absurd-sdk": "0.5.1",
